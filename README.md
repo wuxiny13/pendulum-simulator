@@ -4,9 +4,9 @@
 
 - 作品文件：`index.html`（HTML + CSS + Canvas 2D，无外部依赖）
 - 运行方式：双击 `index.html`，用浏览器打开即可
-- GitHub 仓库：`https://github.com/<你的GitHub用户名>/pendulum-simulator`
+- GitHub 仓库：`https://github.com/wuxiny13/pendulum-simulator`
 
-> 提交前请把上面的 `<你的GitHub用户名>` 换成你自己的 GitHub 用户名，并确认仓库已经 `git push`。
+> 仓库已推送到 GitHub，`main` 分支包含本项目的提交记录。
 
 ---
 
@@ -73,6 +73,7 @@ AI 可以一次生成很多功能：轨迹、相图、预设、能量条、音�
 | `docs: 初始化项目说明` | 建立 README，列出项目计划 |
 | `feat: 实现单摆模拟器页面与交互` | 完成 `index.html`：画布、拖动、参数、能量、相图 |
 | `docs: 补充人机协同三反思与仓库链接` | 完成三次反思和 GitHub 地址 |
+| `docs: 更新 GitHub 仓库链接` | 把 README 里的占位符换成真实仓库地址 |
 
 ## 进阶挑战（选做）
 
@@ -86,5 +87,5 @@ AI 可以一次生成很多功能：轨迹、相图、预设、能量条、音�
 pendulum_6108126024吴欣莹/
 ├── index.html   # 单文件应用（HTML + CSS + JS）
 ├── README.md    # 项目说明、物理模型、三反思
-└── .git/        # 至少 3 次提交记录
+└── .git/        # 4 次提交记录
 ```
